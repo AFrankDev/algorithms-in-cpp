@@ -1,5 +1,5 @@
 // splay tree - every access splays the touched node up to the root
-// inserting an existing key just splays it and returns false
+// inserting an existing key just splays it
 
 #include <algorithm>
 #include <cassert>
@@ -39,7 +39,7 @@ public:
         return t;  // found
     }
 
-    // false if the key existed (its node ends up at the root)
+    // false if the key existed, node ends at root
     bool insert(int key) {
         if (root_ == nullptr) {
             root_ = new Node(key);
