@@ -31,6 +31,8 @@ MIT licensed.
 
 - [dp_knapsack.cpp](dp-knapsack/dp_knapsack.cpp) — 0/1 knapsack with dynamic programming, one rolling row, replays the choices backwards
 
+- [longest_common_substring.cpp](longest-common-substring/longest_common_substring.cpp) — finds the longest run of characters appearing in both strings, dp with two rolling rows
+
 ## Run
 
 ```bash
