@@ -29,6 +29,8 @@ MIT licensed.
 
 - [set_cover.cpp](set-cover/set_cover.cpp) — greedily picks the set covering the most uncovered elements each round
 
+- [dp_knapsack.cpp](dp-knapsack/dp_knapsack.cpp) — 0/1 knapsack with dynamic programming, one rolling row, replays the choices backwards
+
 ## Run
 
 ```bash
