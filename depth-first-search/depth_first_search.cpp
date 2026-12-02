@@ -42,7 +42,7 @@ std::vector<int> dfs_recursive(const Graph& g, int start) {
     std::vector<bool> visited(g.size(), false);
     std::vector<int> order;
     dfs_recursive_visit(g, start, visited, order);
-    // pick up whatever the first call missed
+    // pick up what the first call missed
     for (int u = 0; u < static_cast<int>(g.size()); ++u) {
         if (!visited[u]) dfs_recursive_visit(g, u, visited, order);
     }

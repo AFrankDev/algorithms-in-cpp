@@ -21,7 +21,7 @@ public:
     BST(const BST&) = delete;
     BST& operator=(const BST&) = delete;
 
-    // false if the key is already in
+    // false if the key is already there
     bool insert(int key) {
         Node** link = &root_;
         while (*link != nullptr) {
