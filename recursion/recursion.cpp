@@ -1,4 +1,4 @@
-// factorial and fibonacci, recursive vs iterative + tests
+// factorial and fibonacci, recursive vs iterative
 
 #include <cassert>
 #include <cstdint>

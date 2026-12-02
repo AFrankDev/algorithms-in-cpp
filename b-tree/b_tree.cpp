@@ -1,4 +1,4 @@
-// b-tree, min degree 3 - insert with splits, search, in-order traversal
+// b-tree, min degree 3, insert with splits, search, in-order
 // duplicates ignored
 
 #include <algorithm>
