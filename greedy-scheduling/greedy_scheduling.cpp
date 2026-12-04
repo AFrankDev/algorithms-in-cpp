@@ -1,5 +1,5 @@
 // greedy activity selection: earliest finish time first
-// tie break: earlier start, then lower index; input is not modified
+// tie break: earlier start, then lower index; input untouched
 
 #include <algorithm>
 #include <cassert>

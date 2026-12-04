@@ -91,7 +91,7 @@ BfsResult bfs_shortest_path(const Graph& g, int src, int dst) {
     return result;
 }
 
-// checks every hop is a real edge (test helper)
+// checks every hop is a real edge
 bool is_valid_path(const Graph& g, const std::vector<int>& path, int src,
                    int dst) {
     if (path.empty()) {
