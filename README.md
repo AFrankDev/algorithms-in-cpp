@@ -33,6 +33,8 @@ MIT licensed.
 
 - [longest_common_substring.cpp](longest-common-substring/longest_common_substring.cpp) — finds the longest run of characters appearing in both strings, dp with two rolling rows
 
+- [levenshtein_edit_distance.cpp](levenshtein-edit-distance/levenshtein_edit_distance.cpp) — edit distance between two strings, two-row dp, plus the edit script itself
+
 ## Run
 
 ```bash
