@@ -46,7 +46,7 @@ std::string longest_common_substring(const std::string& a,
     return a.substr(best_end_a - best_len, best_len);
 }
 
-// brute-force reference, used by the tests as a cross-check
+// brute-force reference for the tests
 std::string brute_force_lcs(const std::string& a, const std::string& b) {
     std::string best;
     for (int i = 0; i < static_cast<int>(a.size()); ++i) {
@@ -93,7 +93,7 @@ int main() {
         assert(is_substring(r, "BABCB"));
     }
 
-    // cross-check vs brute force: common to both, and maximal
+    // cross-check: common to both, and maximal
     {
         const std::vector<std::pair<std::string, std::string>> cases = {
             {"GreenTea", "MatchaTea"},

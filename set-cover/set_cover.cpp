@@ -12,7 +12,7 @@ struct CoverResult {
     int covered;              // elements covered
 };
 
-// elements are labelled 0..universe_size-1; duplicate labels count once
+// elements labelled 0..universe_size-1, duplicates count once
 CoverResult greedy_set_cover(int universe_size,
                              const std::vector<std::vector<int>>& sets) {
     std::vector<char> is_covered(universe_size, 0);
