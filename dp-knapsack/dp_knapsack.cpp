@@ -1,5 +1,5 @@
 // 0/1 knapsack dp with one rolling row
-// records take decisions per capacity, then replays them backwards
+// records take decisions, replays them backwards
 
 #include <algorithm>
 #include <cassert>

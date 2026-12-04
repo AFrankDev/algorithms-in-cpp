@@ -1,5 +1,5 @@
 // fractional knapsack: greedily take items by value/weight ratio
-// this greedy does not work for 0/1 knapsack, see dp_knapsack
+// this greedy fails for 0/1 knapsack, see dp_knapsack
 
 #include <algorithm>
 #include <cassert>
