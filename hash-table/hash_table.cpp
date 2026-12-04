@@ -75,7 +75,7 @@ public:
 
     bool contains(const K& key) const { return find_entry(key) != nullptr; }
 
-    // missing keys get default-constructed, like std::map
+    // missing keys default-construct, like std::map
     V& operator[](const K& key) {
         if (Entry* entry = find_entry_mut(key)) {
             return entry->value;

@@ -73,7 +73,7 @@ ShortestPaths dijkstra(const AdjList& graph, int source) {
     return result;
 }
 
-// walk parents back from target; empty if unreachable
+// walk parents back from target, empty if unreachable
 std::vector<int> reconstruct_path(const ShortestPaths& sp, int source, int target) {
     std::vector<int> path;
     if (sp.dist[target] < 0) {
