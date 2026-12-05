@@ -184,7 +184,7 @@ void runTests() {
         for (const std::string& y : alphabet) {
             const int brute = bruteForceDistance(x, 0, y, 0);
             assert(levenshteinDistance(x, y) == brute);
-            // script must really transform x into y
+            // script must transform x into y
             const std::vector<EditOp> script = editScript(x, y);
             assert(static_cast<int>(script.size()) == brute);
             assert(applyScript(x, script) == y);
@@ -220,6 +220,6 @@ void runDemo() {
 int main() {
     runTests();
     runDemo();
-    std::cout << "All Levenshtein tests passed.\n";
+    std::cout << "levenshtein_edit_distance: all tests passed\n";
     return 0;
 }
