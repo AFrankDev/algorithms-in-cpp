@@ -243,7 +243,7 @@ void print_query(const Graph& g, int src, int dst) {
 
 int main() {
     run_tests();
-    std::cout << "All BFS tests passed.\n\n";
+    std::cout << "bfs: all tests passed\n";
 
     // demo: diamond plus an island
     Graph demo;

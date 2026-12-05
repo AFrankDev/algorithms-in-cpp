@@ -297,7 +297,7 @@ static void run_tests() {
 
 int main() {
     run_tests();
-    std::cout << "All hash table tests passed.\n\n";
+    std::cout << "hash_table: all tests passed\n";
 
     // demo
     HashTable<std::string, int> ages;

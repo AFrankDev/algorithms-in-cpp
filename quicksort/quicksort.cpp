@@ -154,7 +154,7 @@ static void run_tests() {
 
 int main() {
     run_tests();
-    std::cout << "All quicksort tests passed.\n\n";
+    std::cout << "quicksort: all tests passed\n";
 
     // demo run
     std::vector<int> demo{9, -3, 4, 4, 0, 7, -3, 12, 1, 1, 5, 8, 2, 6, 11, 3,
