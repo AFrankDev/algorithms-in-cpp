@@ -138,7 +138,7 @@ static void run_tests() {
 
 int main() {
     run_tests();
-    std::cout << "All binary search tests passed.\n\n";
+    std::cout << "binary_search: all tests passed\n";
 
     // demo run
     const std::vector<int> data{1, 3, 5, 5, 5, 9, 12};

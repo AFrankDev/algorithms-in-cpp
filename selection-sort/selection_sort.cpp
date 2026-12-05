@@ -92,7 +92,7 @@ static void run_tests() {
 
 int main() {
     run_tests();
-    std::cout << "All selection sort tests passed.\n\n";
+    std::cout << "selection_sort: all tests passed\n";
 
     // demo run
     std::vector<int> demo{-5, 3, 0, 3, -11, 8};

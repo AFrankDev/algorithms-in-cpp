@@ -128,7 +128,7 @@ static void run_tests() {
 
 int main() {
     run_tests();
-    std::cout << "All recursion tests passed.\n\n";
+    std::cout << "recursion: all tests passed\n";
 
     // demo run
     std::cout << "factorial_rec(10) = " << factorial_rec(10) << '\n';
