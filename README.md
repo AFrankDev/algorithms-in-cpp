@@ -37,6 +37,8 @@ MIT licensed.
 
 - [k_nearest_neighbors.cpp](k-nearest-neighbors/k_nearest_neighbors.cpp) — classifies a point by the majority vote of its k closest training points
 
+- [linear_regression.cpp](linear-regression/linear_regression.cpp) — fits a line to points with least squares, gives slope, intercept, and R2
+
 ## Run
 
 ```bash
