@@ -35,6 +35,8 @@ MIT licensed.
 
 - [levenshtein_edit_distance.cpp](levenshtein-edit-distance/levenshtein_edit_distance.cpp) — edit distance between two strings, two-row dp, plus the edit script itself
 
+- [k_nearest_neighbors.cpp](k-nearest-neighbors/k_nearest_neighbors.cpp) — classifies a point by the majority vote of its k closest training points
+
 ## Run
 
 ```bash
