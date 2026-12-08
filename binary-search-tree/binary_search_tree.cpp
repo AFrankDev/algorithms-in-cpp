@@ -1,4 +1,4 @@
-// bst: insert, search, delete, min/max, in-order, height
+// bst: insert, search, delete, in-order, height
 // duplicates are ignored
 
 #include <cassert>

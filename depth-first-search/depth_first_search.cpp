@@ -244,7 +244,7 @@ int main() {
         self[1] = {};
         assert(has_cycle_directed(self));
 
-        // cycle in a part of the graph not reachable from 0
+        // cycle in a part unreachable from 0
         Graph hidden(4);
         hidden[0] = {1};
         hidden[1] = {};
