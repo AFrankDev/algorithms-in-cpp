@@ -225,6 +225,6 @@ void runDemo() {
 int main() {
     runTests();
     runDemo();
-    std::cout << "All k-NN tests passed.\n";
+    std::cout << "k_nearest_neighbors: all tests passed\n";
     return 0;
 }

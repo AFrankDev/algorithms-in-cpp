@@ -225,6 +225,6 @@ void runDemo() {
 int main() {
     runTests();
     runDemo();
-    std::cout << "All linear regression tests passed.\n";
+    std::cout << "linear_regression: all tests passed\n";
     return 0;
 }
