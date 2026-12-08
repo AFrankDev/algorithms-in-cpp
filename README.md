@@ -39,6 +39,8 @@ MIT licensed.
 
 - [linear_regression.cpp](linear-regression/linear_regression.cpp) — fits a line to points with least squares, gives slope, intercept, and R2
 
+- [inverted_index.cpp](inverted-index/inverted_index.cpp) — maps each term to the documents containing it, posting lists stay sorted for AND/OR queries
+
 ## Run
 
 ```bash
