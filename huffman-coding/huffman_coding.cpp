@@ -42,7 +42,7 @@ public:
 
         if (pq.empty()) return;
 
-        // one distinct char, just use code "0"
+        // one distinct char, use code "0"
         if (pq.size() == 1) {
             Node* only = pq.top().second;
             codes_[only->ch] = "0";
