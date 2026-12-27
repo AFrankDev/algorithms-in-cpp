@@ -42,6 +42,7 @@ MIT licensed.
 - [inverted_index.cpp](inverted-index/inverted_index.cpp) — maps each term to the documents containing it, posting lists stay sorted for AND/OR queries
 
 - [longest_common_subsequence.cpp](longest-common-subsequence/longest_common_subsequence.cpp) — finds the longest string contained in both inputs as scattered characters, dp over prefixes then backtracks
+- [fourier_transform.cpp](fourier-transform/fourier_transform.cpp) — naive DFT and radix-2 FFT side by side, forward/inverse round-trip verified against the naive transform
 
 ## Run
 
