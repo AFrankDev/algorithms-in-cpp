@@ -52,7 +52,7 @@ ShortestPaths dijkstra(const AdjList& graph, int source) {
         const auto [d, u] = pq.top();
         pq.pop();
         if (d > dist[u]) {
-            continue;  // stale entry
+            continue;  // stale heap entry, skip it
         }
         for (const Edge& e : graph[u]) {
             const long long nd = d + e.weight;
