@@ -59,7 +59,7 @@ int main() {
     const std::vector<Activity> acts_copy = acts;
     std::vector<int> picks = select_activities(acts);
     assert((picks == std::vector<int>({0, 2})));
-    assert(acts == acts_copy);  // input not mutated
+    assert(acts == acts_copy);  // input is left untouched
 
     // contained intervals
     std::vector<Activity> contained = {{0, 10}, {2, 4}, {3, 5}};

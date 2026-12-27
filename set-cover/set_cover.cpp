@@ -23,7 +23,7 @@ CoverResult greedy_set_cover(int universe_size,
     result.covered = 0;
 
     while (covered < universe_size) {
-        // most new elements wins
+        // the set with the most new elements wins
         int best = -1;
         int best_gain = 0;
         for (int s = 0; s < static_cast<int>(sets.size()); ++s) {
