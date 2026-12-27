@@ -85,7 +85,7 @@ static void run_tests() {
     }
     check_against_reference(random2);
 
-    // check the output is sorted
+    // sanity check: output really is sorted
     selection_sort(random2);
     assert(is_sorted_non_decreasing(random2));
 }
