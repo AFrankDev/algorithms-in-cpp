@@ -46,6 +46,7 @@ MIT licensed.
 - [map_reduce.cpp](map-reduce/map_reduce.cpp) — word-count pipeline: map, shuffle, reduce, the shape of a distributed job in one process
 - [bloom_filter.cpp](bloom_filter/bloom_filter.cpp) — probabilistic set that answers "definitely not here" or "maybe here", double hashing, false-positive rate checked against theory
 - [hyperloglog.cpp](hyperloglog/hyperloglog.cpp) — estimates how many distinct items a stream holds using tiny sketches, error bounds asserted
+- [diffie_hellman.cpp](diffie-hellman/diffie_hellman.cpp) — two sides turn public numbers into the same shared secret, square-and-multiply modular exponentiation
 
 ## Run
 
