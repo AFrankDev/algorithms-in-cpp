@@ -47,6 +47,7 @@ MIT licensed.
 - [bloom_filter.cpp](bloom_filter/bloom_filter.cpp) — probabilistic set that answers "definitely not here" or "maybe here", double hashing, false-positive rate checked against theory
 - [hyperloglog.cpp](hyperloglog/hyperloglog.cpp) — estimates how many distinct items a stream holds using tiny sketches, error bounds asserted
 - [diffie_hellman.cpp](diffie-hellman/diffie_hellman.cpp) — two sides turn public numbers into the same shared secret, square-and-multiply modular exponentiation
+- [locality_sensitive_hashing.cpp](locality-sensitive-hashing/locality_sensitive_hashing.cpp) — finds similar items without comparing every pair, minhash signatures plus banded buckets
 
 ## Run
 
